@@ -107,7 +107,7 @@ function BuildingNow() {
   return (
     <section id="work" className="section">
       <h2 className="title reveal">What I'm building now</h2>
-      <div className="grid-3">
+      <div className="grid-2">
         {buildingNow.map((c) => (
           <article key={c.title} className="card feature reveal">
             <span className="tag">{c.tag}</span>

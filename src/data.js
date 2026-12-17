@@ -37,21 +37,13 @@ export const buildingNow = [
     body: 'A multi-domain sentiment classifier trained on 8,000 Amazon reviews across Books, DVDs, Electronics and Kitchen. Compares classic models against a fine-tuned transformer.',
     link: 'https://github.com/jsmartinco/review-pulse',
     linkLabel: 'See the repo',
-  },
-  {
-    tag: "Master's",
-    title: 'Fine-tuning transformers',
-    body: 'My current study project: fine-tuning BERT for text classification and explaining its predictions, building on earlier scikit-learn baselines.',
-    link: 'https://github.com/jsmartinco/NLP2',
-    linkLabel: 'See the ML work',
-  },
+  }
 ];
 
 export const howIWork = {
   title: 'How I build',
   paragraphs: [
-    'For machine learning I follow CRISP-DM: understand the problem first, then the data, and only then pick a model. Every project ends with an evaluation I can explain, not just an accuracy number.',
-    'On the backend side I bring the habits of an enterprise team: REST APIs with clear contracts, tested services (JUnit, Mockito), tuned SQL, and Agile/Scrum delivery.',
+    'For machine learning I follow CRISP-DM: understand the problem first, then the data, and only then pick a model. Every project ends with an evaluation I can explain, not just an accuracy number.'
   ],
   steps: [
     ['business', 'understand'],
