@@ -1,27 +1,29 @@
+/* Light theme: pale "blue cake" frosting */
 :root {
-  --bg: #fafaf9;
-  --fg: #0c0a09;
+  --bg: #eef5fc;
+  --fg: #0b1a30;
   --card: #ffffff;
-  --muted: #f5f5f4;
-  --muted-fg: #79716b;
-  --border: #e7e5e4;
-  --accent: #059669;
-  --accent-soft: #05966914;
-  --grid: #0c0a090a;
+  --muted: #e2edf9;
+  --muted-fg: #5b6b80;
+  --border: #d3e1f1;
+  --accent: #2b7bd6;
+  --accent-soft: #2b7bd614;
+  --brick: #2b7bd61f;
   --radius: 14px;
   --font: 'Inter', ui-sans-serif, system-ui, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, monospace;
 }
+/* Dark theme: deep navy with baby-blue accent */
 .dark {
-  --bg: #0c0a09;
-  --fg: #fafaf9;
-  --card: #1c1917;
-  --muted: #292524;
-  --muted-fg: #a6a09b;
-  --border: #ffffff1a;
-  --accent: #10b981;
-  --accent-soft: #10b9811a;
-  --grid: #ffffff08;
+  --bg: #0a1222;
+  --fg: #f1f6fd;
+  --card: #111c31;
+  --muted: #1a2843;
+  --muted-fg: #94a6c0;
+  --border: #ffffff14;
+  --accent: #7cc4fa;
+  --accent-soft: #7cc4fa1a;
+  --brick: #7cc4fa14;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -37,13 +39,19 @@ body {
 a { color: inherit; text-decoration: none; }
 .accent { color: var(--accent); }
 
+/* Brick wall pattern (Hero Patterns). The SVG is used as a mask so
+   the brick colour follows the theme through --brick. */
 .bg-grid {
   position: fixed; inset: 0; z-index: -1; pointer-events: none;
-  background-image:
-    linear-gradient(var(--grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
-  background-size: 48px 48px;
-  mask-image: radial-gradient(ellipse at top, #000 30%, transparent 75%);
+  background: var(--brick);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg width='42' height='44' viewBox='0 0 42 44' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23000' fill-rule='evenodd' d='M0 0h42v44H0V0zm1 1h40v20H1V1zM0 23h20v20H0V23zm22 0h20v20H22V23z'/%3E%3C/svg%3E"), radial-gradient(ellipse at top, #000 35%, transparent 80%);
+  mask-image: url("data:image/svg+xml,%3Csvg width='42' height='44' viewBox='0 0 42 44' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23000' fill-rule='evenodd' d='M0 0h42v44H0V0zm1 1h40v20H1V1zM0 23h20v20H0V23zm22 0h20v20H22V23z'/%3E%3C/svg%3E"), radial-gradient(ellipse at top, #000 35%, transparent 80%);
+  -webkit-mask-size: 42px 44px, 100% 100%;
+  mask-size: 42px 44px, 100% 100%;
+  -webkit-mask-repeat: repeat, no-repeat;
+  mask-repeat: repeat, no-repeat;
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
 }
 
 /* Header */
